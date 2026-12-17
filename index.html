@@ -98,6 +98,8 @@ a { color: var(--accent); }
     <li><strong>다른 앱 위에 표시</strong>(선택, 기본 꺼짐): 사용자가 설정관리에서 '플로팅 카메라'를 켠 경우, 다른 앱을 쓰는 중에도 영수증 촬영 버튼을 띄움</li>
     <li><strong>포그라운드 서비스</strong>: 플로팅 카메라 버튼이 켜져 있는 동안 상단 알림을 표시하며 버튼을 유지. 알림의 '끄기'로 언제든 종료</li>
     <li><strong>기기 시작 시 실행</strong>: 사용자가 플로팅 카메라를 켜 둔 경우에만 재부팅·앱 업데이트 후 버튼을 다시 표시</li>
+    <li><strong>배터리 사용제한 해제</strong>(배터리 최적화 예외): 플로팅 카메라 버튼과 알림창 빠른 입력이 백그라운드에서 꺼지지 않도록 하기 위해 첫 실행 때 요청. 이 권한으로 정보를 수집하지 않음</li>
+    <li><strong>알림</strong>(선택): 알림창 빠른 입력(+ 수입 · + 지출 · 영수증 찍기) 표시. 설정관리에서 끌 수 있음</li>
     <li><strong>문자(SMS) 읽기·받기</strong>(선택): 카드·은행 결제 문자 자동입력</li>
     <li><strong>알림 접근</strong>(선택): 카드사·간편결제 앱 결제 알림 자동입력</li>
     <li><strong>생체 인증</strong>(선택): 앱 잠금 해제</li>
@@ -109,7 +111,7 @@ a { color: var(--accent); }
 
   <h2>8. 방침의 변경</h2>
   <p>이 방침이 바뀌면 이 페이지에 변경 내용과 시행일을 게시합니다.<br>
-  2026-12-17 변경: 영수증 촬영·AI 읽기(Google Gemini API 전송), 플로팅 카메라 관련 권한 추가.</p>
+  2026-12-17 변경: 영수증 촬영·AI 읽기(Google Gemini API 전송), 플로팅 카메라·배터리 사용제한 해제·알림 권한 추가.</p>
 
   <h2>9. 문의</h2>
   <p>개발자: BEATIIUP<br>이메일: <a href="mailto:jyoungjae2014@gmail.com">jyoungjae2014@gmail.com</a></p>
@@ -126,7 +128,7 @@ a { color: var(--accent); }
   The developer uses the paid tier of the Gemini API; under the <a href="https://ai.google.dev/gemini-api/terms">Gemini API Additional Terms of Service</a>, Google does not use paid-tier prompts or responses to improve its products,
   and may retain them for a limited period for abuse monitoring and legal purposes. You can turn AI reading off in More › Settings (설정관리) › Receipt (영수증) › "AI로 더 정확하게 읽기"; receipt photos are then processed only on the device. Receipt photos you save are kept in the app's private storage on your device.</p>
   <p><strong>Permissions.</strong> Internet/network state (only for AI receipt reading); Camera (optional, receipt photos); Display over other apps and Foreground service (optional, off by default: a floating receipt-camera button shown while you use other apps, with an ongoing notification you can dismiss with "Turn off");
-  Receive boot completed (only to restore that floating button after a reboot or app update if you turned it on); SMS (READ_SMS, RECEIVE_SMS, optional: payment/bank messages only, other messages are not stored);
+  Receive boot completed (only to restore that floating button after a reboot or app update if you turned it on); Ignore battery optimizations (requested at first launch so the floating button and the notification quick-entry bar are not stopped in the background; no data is collected with it); Notifications (optional: the quick-entry bar in the notification shade, can be turned off in settings); SMS (READ_SMS, RECEIVE_SMS, optional: payment/bank messages only, other messages are not stored);
   Notification access (optional: card, bank and payment-app notifications only); Biometrics (optional: app lock).</p>
   <p>Except for AI receipt reading described above, the app does not send any data to anyone, including the developer, and does not share or sell data to third parties. It contains no ads or analytics SDKs; there is no sign-up or login.
   Backups or CSV exports are created only when you run them, to a location you choose. Deleting entries, resetting, or uninstalling the app removes the data, including saved receipt photos.
